@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>สมุดขี้ฟ้องของบรม</title>
+  <meta name="claude:search" content="สมุดออนไลน์ปกหนังสีชมพูลายดาวที่พลิกหน้าได้เหมือนสมุดจริง ทุกคนเขียนฟ้อง บ่น หรือบอกความในใจลงบนหน้ากระดาษ แล้วเปิดอ่านหน้าของคนอื่นได้ เลือกกระดาษ ลายมือ สีหมึก แปะสติกเกอร์ไดคัทและตราปั๊มได้ มีเสียงพลิกกระดาษและเสียงดินสอ คล้ายสมุดเฟรนด์ชิปหรือสมุดเยี่ยมแบบสแครปบุ๊ก">
+  <meta name="description" content="สมุดเล่มเล็กที่ใครก็มาเขียนฟ้อง ระบาย หรือบอกความในใจได้ แล้วก็แอบเปิดอ่านหน้าของคนอื่นได้ด้วย">
+  <meta name="theme-color" content="#F3E1DA">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="สมุดขี้ฟ้องของบรม">
+  <meta property="og:description" content="ฟ้องได้ บ่นได้ ระบายได้ แล้วก็เปิดอ่านของคนอื่นได้ทุกหน้า">
+  <meta property="og:image" content="og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/rabbit-thin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/mn-burger-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9.5 5.5 16 12l-6.5 6.5"/></symbol>
+    <symbol id="i-first" viewBox="0 0 24 24"><path d="M12 6 6 12l6 6M18 6l-6 6 6 6"/></symbol>
+    <symbol id="i-last" viewBox="0 0 24 24"><path d="m12 6 6 6-6 6M6 6l6 6-6 6"/></symbol>
+    <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4.5 19.5 5.6 15 15.8 4.8a1.9 1.9 0 0 1 2.7 0l.7.7a1.9 1.9 0 0 1 0 2.7L9 18.4z"/><path d="m13.8 6.8 3.4 3.4M4.5 19.5 9 18.4"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4.5 9.5h3l4-3.5v12l-4-3.5h-3z"/><path d="M15.5 9.2c.9.8 1.3 1.7 1.3 2.8s-.4 2-1.3 2.8M18 6.8c1.6 1.4 2.4 3.2 2.4 5.2s-.8 3.8-2.4 5.2"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M4.5 9.5h3l4-3.5v12l-4-3.5h-3z"/><path d="m16 9.5 5 5m0-5-5 5"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 4v11M8 7.5 12 4l4 3.5"/><path d="M7 11H6a1.5 1.5 0 0 0-1.5 1.5v6A1.5 1.5 0 0 0 6 20h12a1.5 1.5 0 0 0 1.5-1.5v-6A1.5 1.5 0 0 0 18 11h-1"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6.5 6.5 11 11m0-11-11 11"/></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><rect x="4.5" y="4.5" width="15" height="15" rx="3.5"/><circle cx="9" cy="9" r=".9" class="dot"/><circle cx="15" cy="15" r=".9" class="dot"/><circle cx="15" cy="9" r=".9" class="dot"/><circle cx="9" cy="15" r=".9" class="dot"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5.5 12.5 4 4 9-9.5"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7.5h14M9.5 7.5V5.5h5v2M7 7.5l.8 11.2a1.5 1.5 0 0 0 1.5 1.3h5.4a1.5 1.5 0 0 0 1.5-1.3L17 7.5"/></symbol>
+  </defs>
+</svg>
+
+<div class="app" id="app">
+
+  <div class="desk-deco" aria-hidden="true">
+    <img class="deco deco--bells" src="stickers/pink-bells.webp" alt="">
+    <img class="deco deco--blooms" src="stickers/orange-blooms.webp" alt="">
+    <img class="deco deco--star" src="stickers/paper-star.webp" alt="">
+    <img class="deco deco--letter" src="stickers/letter-stars.webp" alt="">
+    <svg class="deco deco--pencil" viewBox="0 0 360 34">
+      <defs>
+        <linearGradient id="pb" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#FCE49A"/><stop offset=".34" stop-color="#FCE49A"/>
+          <stop offset=".35" stop-color="#F6CB55"/><stop offset=".66" stop-color="#F6CB55"/>
+          <stop offset=".67" stop-color="#E3AE36"/><stop offset="1" stop-color="#E3AE36"/>
+        </linearGradient>
+        <linearGradient id="pm" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#EEF0F3"/><stop offset=".5" stop-color="#BFC4CC"/><stop offset="1" stop-color="#9AA0AA"/>
+        </linearGradient>
+      </defs>
+      <path d="M14 4h30v26H14a12 13 0 0 1 0-26z" fill="#F29AB0"/>
+      <path d="M14 4h30v9H14a12 9 0 0 0-9 4 12 13 0 0 1 9-13z" fill="#F8BFCD" opacity=".7"/>
+      <rect x="44" y="3" width="28" height="28" rx="2" fill="url(#pm)"/>
+      <path d="M50 3v28M56 3v28M62 3v28" stroke="#8D939D" stroke-width="1.4" opacity=".7"/>
+      <rect x="72" y="4" width="214" height="26" fill="url(#pb)"/>
+      <path d="M286 4 340 15.5V18.5L286 30z" fill="#F2D3A6"/>
+      <path d="M286 4l12 3.5v19L286 30" fill="#E8C08A" opacity=".55"/>
+      <path d="M327 12.7 352 17l-25 4.3z" fill="#4A4950"/>
+    </svg>
+  </div>
+
+  <header class="topbar">
+    <div class="brand" aria-label="สมุดขี้ฟ้องของบรม">
+      <img class="brand__tape" src="stickers/gingham-tape.webp" alt="">
+      <div class="brand__title" id="brandTitle">สมุดขี้ฟ้อง<span>ของบรม</span></div>
+      <div class="brand__sub">ฟ้องได้ บ่นได้ อ่านได้ทุกคน</div>
+    </div>
+    <div class="topbar__actions">
+      <button class="chip-btn" id="shareBtn" type="button" aria-label="แชร์สมุดเล่มนี้">
+        <svg class="ico"><use href="#i-share"/></svg><span class="chip-btn__txt">แชร์</span>
+      </button>
+      <button class="chip-btn" id="soundBtn" type="button" aria-pressed="true" aria-label="ปิดเสียง">
+        <svg class="ico ico--on"><use href="#i-sound"/></svg>
+        <svg class="ico ico--off"><use href="#i-mute"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="stage" id="stage">
+    <div class="book-shift" id="bookShift">
+      <div class="book-board" id="bookBoard" aria-hidden="true"></div>
+      <div class="book-host" id="bookHost" aria-label="หน้าสมุด ลากมุมกระดาษหรือปัดเพื่อพลิกหน้า"></div>
+    </div>
+  </main>
+
+  <nav class="dock" aria-label="พลิกหน้าสมุด">
+    <div class="dock__pill">
+      <button class="round-btn" id="prevBtn" type="button" aria-label="หน้าก่อน"><svg class="ico"><use href="#i-left"/></svg></button>
+      <button class="page-ind" id="pageInd" type="button" aria-haspopup="dialog" aria-expanded="false">
+        <span class="page-ind__main" id="pageIndMain">ปกหน้า</span>
+        <span class="page-ind__sub" id="pageIndSub">แตะเพื่อข้ามหน้า</span>
+      </button>
+      <button class="round-btn" id="nextBtn" type="button" aria-label="หน้าถัดไป"><svg class="ico"><use href="#i-right"/></svg></button>
+    </div>
+    <button class="write-btn" id="writeBtn" type="button">
+      <svg class="ico"><use href="#i-pencil"/></svg>
+      <span>เขียนฟ้อง</span>
+    </button>
+  </nav>
+
+  <div class="jump" id="jump" role="dialog" aria-label="ข้ามไปหน้าอื่น" hidden>
+    <div class="jump__label"><span>ข้ามไป</span><b id="jumpVal">หน้า 1</b></div>
+    <input class="jump__range" id="jumpRange" type="range" min="1" max="1" value="1" aria-label="เลือกหน้า">
+    <div class="jump__btns">
+      <button type="button" class="mini-btn" data-jump="first"><svg class="ico"><use href="#i-first"/></svg>หน้าแรก</button>
+      <button type="button" class="mini-btn" data-jump="random"><svg class="ico"><use href="#i-shuffle"/></svg>สุ่มอ่าน</button>
+      <button type="button" class="mini-btn" data-jump="latest">ล่าสุด<svg class="ico"><use href="#i-last"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<!-- โต๊ะเขียน -->
+<div class="writer" id="writer" role="dialog" aria-modal="true" aria-labelledby="writerTitle" hidden>
+  <div class="writer__scrim" data-close></div>
+  <div class="writer__frame">
+    <header class="writer__bar">
+      <button class="chip-btn chip-btn--ghost" type="button" data-close aria-label="ปิดโต๊ะเขียน (ร่างจะถูกเก็บไว้)">
+        <svg class="ico"><use href="#i-close"/></svg>
+      </button>
+      <h2 class="writer__title" id="writerTitle">เขียนฟ้องบรม</h2>
+      <button class="send-btn send-btn--bar" type="button" data-send><span>ติดลงสมุด</span></button>
+    </header>
+
+    <div class="writer__desk" id="writerDesk">
+      <div class="writer__paper" id="writerPaper"></div>
+    </div>
+
+    <aside class="writer__tools" aria-label="อุปกรณ์เขียน">
+      <div class="tools__tabs" role="tablist">
+        <button role="tab" type="button" class="tab" data-tab="paper" aria-selected="true">กระดาษ</button>
+        <button role="tab" type="button" class="tab" data-tab="font" aria-selected="false">ลายมือ</button>
+        <button role="tab" type="button" class="tab" data-tab="ink" aria-selected="false">สีหมึก</button>
+        <button role="tab" type="button" class="tab" data-tab="sticker" aria-selected="false">สติกเกอร์</button>
+        <button role="tab" type="button" class="tab" data-tab="stamp" aria-selected="false">ตราปั๊ม</button>
+      </div>
+      <div class="tools__panels">
+        <div class="panel" data-panel="paper" role="tabpanel"><div class="opts opts--paper" id="optPaper"></div></div>
+        <div class="panel" data-panel="font" role="tabpanel" hidden><div class="opts opts--font" id="optFont"></div></div>
+        <div class="panel" data-panel="ink" role="tabpanel" hidden><div class="opts opts--ink" id="optInk"></div></div>
+        <div class="panel" data-panel="sticker" role="tabpanel" hidden>
+          <p class="panel__hint">แตะเพื่อแปะ แล้วลากไปวางตรงไหนก็ได้ จับปุ่มมุมเพื่อหมุนหรือย่อขยาย</p>
+          <div class="opts opts--sticker" id="optSticker"></div>
+        </div>
+        <div class="panel" data-panel="stamp" role="tabpanel" hidden>
+          <p class="panel__hint">ปั๊มได้หลายอัน ลากไปวางให้ตรงใจได้เลย</p>
+          <div class="opts opts--sticker opts--stamp" id="optStamp"></div>
+        </div>
+      </div>
+      <div class="tools__foot">
+        <button class="text-btn" type="button" id="tearBtn"><svg class="ico"><use href="#i-trash"/></svg>ฉีกทิ้ง เริ่มใหม่</button>
+        <button class="send-btn" type="button" data-send><span>ติดลงสมุด</span></button>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden>
+  <span class="toast__msg" id="toastMsg"></span>
+  <button class="toast__act" id="toastAct" type="button" hidden></button>
+</div>
+
+<noscript><p class="noscript">สมุดเล่มนี้ต้องเปิด JavaScript ก่อนน้า</p></noscript>
+
+<script src="js/config.js"></script>
+<script src="vendor/page-flip.browser.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
