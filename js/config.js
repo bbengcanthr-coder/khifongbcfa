@@ -8,7 +8,7 @@
  * POLL_SECONDS: เช็กหน้าใหม่ทุกกี่วินาที ระหว่างที่เปิดเว็บค้างไว้
  */
 window.SMUD_CONFIG = {
-  API_URL: '',
+  API_URL: 'https://script.google.com/macros/s/AKfycbwaV3CmaB4NQSjbxLvum5XxaSbvDJkL6PlHm0UKzJu-pwdUYGZzaFzEVkYaTTZc9wF3/exec',
   OWNER: 'บรม',
   MAX_CHARS: 300,
   POLL_SECONDS: 60,
